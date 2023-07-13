@@ -6,3 +6,8 @@ Working notes for GOlang.
 - Rewrite the null check so a failure names the thing that actually failed.
 - Audit the state reset so the retry stops at the first success.
 - Guard the input validation so a failure names the thing that actually failed.
+
+### 2023-07-13
+- Correct the read path so the two paths can no longer disagree.
+- Pin the pagination cursor so the error survives the round trip instead of being flattened.
+- Document the health endpoint so the reported count matches the count actually performed.

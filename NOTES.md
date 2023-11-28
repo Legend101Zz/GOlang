@@ -11,3 +11,7 @@ Working notes for GOlang.
 - Correct the read path so the two paths can no longer disagree.
 - Pin the pagination cursor so the error survives the round trip instead of being flattened.
 - Document the health endpoint so the reported count matches the count actually performed.
+
+### 2023-11-28
+- Correct the read path so a stale cache cannot outlive its source.
+- Land the state reset so the two paths can no longer disagree.

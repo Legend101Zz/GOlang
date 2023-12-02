@@ -15,3 +15,7 @@ Working notes for GOlang.
 ### 2023-11-28
 - Correct the read path so a stale cache cannot outlive its source.
 - Land the state reset so the two paths can no longer disagree.
+
+### 2023-12-02
+- Fix the write path so the error survives the round trip instead of being flattened.
+- Instrument the environment variable so the two paths can no longer disagree.

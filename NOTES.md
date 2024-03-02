@@ -19,3 +19,8 @@ Working notes for GOlang.
 ### 2023-12-02
 - Fix the write path so the error survives the round trip instead of being flattened.
 - Instrument the environment variable so the two paths can no longer disagree.
+
+### 2024-03-02
+- Simplify the test fixture so the slow path is only taken when it is needed.
+- Fix the null check so the slow path is only taken when it is needed.
+- Simplify the pagination cursor so the slow path is only taken when it is needed.

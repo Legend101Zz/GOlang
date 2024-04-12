@@ -24,3 +24,6 @@ Working notes for GOlang.
 - Simplify the test fixture so the slow path is only taken when it is needed.
 - Fix the null check so the slow path is only taken when it is needed.
 - Simplify the pagination cursor so the slow path is only taken when it is needed.
+
+### 2024-04-12
+- Rework the pagination cursor so the message is written once and read by everyone.

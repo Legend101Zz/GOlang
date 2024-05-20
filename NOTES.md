@@ -27,3 +27,7 @@ Working notes for GOlang.
 
 ### 2024-04-12
 - Rework the pagination cursor so the message is written once and read by everyone.
+
+### 2024-05-20
+- Harden the log line so the narrow case stops going through the wide path.
+- Simplify the config loader so the old behaviour stays reachable behind the same flag.

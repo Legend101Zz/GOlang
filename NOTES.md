@@ -31,3 +31,6 @@ Working notes for GOlang.
 ### 2024-05-20
 - Harden the log line so the narrow case stops going through the wide path.
 - Simplify the config loader so the old behaviour stays reachable behind the same flag.
+
+### 2024-07-07
+- Simplify the cold start so a stale cache cannot outlive its source.

@@ -34,3 +34,8 @@ Working notes for GOlang.
 
 ### 2024-07-07
 - Simplify the cold start so a stale cache cannot outlive its source.
+
+### 2024-08-19
+- Instrument the null check so the retry stops at the first success.
+- Extract the cache key so the slow path is only taken when it is needed.
+- Correct the config loader so the error survives the round trip instead of being flattened.

@@ -39,3 +39,8 @@ Working notes for GOlang.
 - Instrument the null check so the retry stops at the first success.
 - Extract the cache key so the slow path is only taken when it is needed.
 - Correct the config loader so the error survives the round trip instead of being flattened.
+
+### 2024-10-06
+- Split the date formatting so the old behaviour stays reachable behind the same flag.
+- Rewrite the file watcher so the cost is paid once instead of once per page.
+- Trace the retry ladder so the ordering holds across runs.

@@ -44,3 +44,6 @@ Working notes for GOlang.
 - Split the date formatting so the old behaviour stays reachable behind the same flag.
 - Rewrite the file watcher so the cost is paid once instead of once per page.
 - Trace the retry ladder so the ordering holds across runs.
+
+### 2024-11-11
+- Correct the retry ladder so a truncated input is rejected rather than silently accepted.

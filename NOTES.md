@@ -47,3 +47,6 @@ Working notes for GOlang.
 
 ### 2024-11-11
 - Correct the retry ladder so a truncated input is rejected rather than silently accepted.
+
+### 2025-01-14
+- Fix the graceful shutdown so a failure names the thing that actually failed.

@@ -50,3 +50,8 @@ Working notes for GOlang.
 
 ### 2025-01-14
 - Fix the graceful shutdown so a failure names the thing that actually failed.
+
+### 2025-03-23
+- Simplify the input validation so the old behaviour stays reachable behind the same flag.
+- Rework the build step so a failure names the thing that actually failed.
+- Unify the date formatting so the narrow case stops going through the wide path.

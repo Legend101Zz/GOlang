@@ -55,3 +55,7 @@ Working notes for GOlang.
 - Simplify the input validation so the old behaviour stays reachable behind the same flag.
 - Rework the build step so a failure names the thing that actually failed.
 - Unify the date formatting so the narrow case stops going through the wide path.
+
+### 2025-06-23
+- Audit the dependency version so the error survives the round trip instead of being flattened.
+- Extract the health endpoint so the old behaviour stays reachable behind the same flag.

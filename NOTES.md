@@ -59,3 +59,8 @@ Working notes for GOlang.
 ### 2025-06-23
 - Audit the dependency version so the error survives the round trip instead of being flattened.
 - Extract the health endpoint so the old behaviour stays reachable behind the same flag.
+
+### 2025-10-25
+- Hoist the log line so the retry stops at the first success.
+- Hoist the state reset so the message is written once and read by everyone.
+- Simplify the graceful shutdown so a truncated input is rejected rather than silently accepted.
